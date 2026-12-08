@@ -1,5 +1,7 @@
 # Europe Weather Forecast
 
+**English** · [Deutsch](README.de.md)
+
 A simple, elegant weather forecast application for European cities using the free 7Timer API. This project displays a 7-day weather forecast without requiring any API keys.
 
 ## Features
@@ -61,3 +63,4 @@ Simply open `index.html` in your web browser. No build process or server require
 ## License
 
 This project is open source and available under the MIT License.
+
